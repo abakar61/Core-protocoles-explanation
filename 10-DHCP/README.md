@@ -9,7 +9,7 @@ Without DHCP, a network administrator would need to manually configure every dev
 DHCP can automatically provide:
 
 - IP address
-- Subnet mask
+- Subnet maska
 - Default gateway
 - DNS server
 - Domain name
